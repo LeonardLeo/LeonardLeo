@@ -1,52 +1,73 @@
-# Hi, I'm Leo.
+# Hi, I'm Leonard (Leo).
 
-### I build software around data, machine learning and real-world problems.
+I've always enjoyed figuring out how things work and finding ways to make them work better. My background is in Economics, Mathematics and Statistics, but learning to programme opened up a whole new way for me to approach problems. Instead of stopping at the point where I understood a problem, I could build something to help solve it.
 
-I'm a data scientist and product developer. I enjoy working through a problem from the first exploratory analysis to the point where someone can actually use the solution. Sometimes that means building a Python library; other times it means developing a predictive model, an API or an entire application.
+These days, much of my work involves Python, machine learning, data analysis and software development. I enjoy all the stages of a project, from working out what the data is telling me to writing the code that turns an idea into something people can use.
 
-I started BuildML because I wanted machine learning workflows to be easier to teach, understand and reproduce. That same interest in making complicated things easier to work with runs through much of what I build here.
+This GitHub is where I share some of that work. You'll find libraries, applications, analytical projects and experiments that cover different areas of technology. Some are older projects from when I was learning a particular concept. Others are projects I continue to develop and improve.
 
-[BuildML on PyPI](https://pypi.org/project/buildml/) · [Technical writing](https://medium.com/@workwithtechleo) · [Get in touch](mailto:workwithtechleo@gmail.com)
+## A little about how I got here
 
----
+Before I became interested in data science, I was drawn to the mathematical and statistical side of Economics. I wanted to understand why things happened, how different factors influenced an outcome and whether the information available could help us make better decisions.
 
-## Currently building
+Programming gave me the tools to explore those questions in greater depth. It also introduced me to machine learning, where I could use historical data to build models and test how well they performed on information they had not seen before.
 
-### [BuildML](https://github.com/TechLeo-Libraries/BuildML)
+Teaching data science had a big influence on the way I approach software. When you have to explain a concept to someone who is encountering it for the first time, you quickly realise which parts of a process are unnecessarily complicated. I saw this repeatedly when teaching people how to prepare data, train models and evaluate their results. It eventually led me to start building a Python library of my own.
 
-A Python library for building, training and evaluating machine learning models through a consistent workflow. The focus is on reusable preprocessing, sensible data splitting and reproducible experimentation.
+## BuildML
+
+[BuildML](https://github.com/TechLeo-Libraries/BuildML) started in 2023 with a fairly simple idea. I wanted to make it easier for someone learning machine learning to get through a complete experiment without having to repeat the same preparation code every time they tried a different model.
+
+A typical machine learning project involves much more than choosing an algorithm. You need to work out which columns to use, deal with missing values, separate the training data from the test data, fit a model and decide whether the results are any good. Repeating these steps across several experiments can become difficult to manage, especially when you are still learning.
+
+The library has grown beyond that initial idea. Its current interface uses a Session to keep the data, preparation steps, model and evaluation together. It supports different ways of splitting data, comparing models and organising experiments. One particularly important part of the design is making sure that information from the test data does not accidentally influence how the model is trained.
+
+If you work with machine learning in Python or are just getting started, you can install it with:
 
 ```bash
 pip install buildml
 ```
 
-[Source code](https://github.com/TechLeo-Libraries/BuildML) · [Documentation](https://buildml.readthedocs.io/en/latest/) · [PyPI](https://pypi.org/project/buildml/)
+The documentation contains examples you can follow with your own data.
 
-## Selected repositories
+[GitHub repository](https://github.com/TechLeo-Libraries/BuildML) | [Documentation](https://buildml.readthedocs.io/en/latest/) | [PyPI](https://pypi.org/project/buildml/)
 
-| Project | What it explores |
-| :--- | :--- |
-| [CACA — Context-Aware Conversational Agent](https://github.com/LeonardLeo/Context-Aware-Conversational-Agent--CACA-) | Local language models, contextual memory, supervised dialogue classification and an interactive NLP evaluation workspace. |
-| [CareOS](https://github.com/LeonardLeo/CareOS) | An in-development software platform for home-based care operations. |
-| [UK House Price Modelling](https://github.com/LeonardLeo/Creating-a-Predictive-Model-and-Analyzing-the-Impact-of-Brexit-on-UK-House-Prices) | Exploratory analysis and predictive modelling of the UK housing market around Brexit. |
-| [Bank Customer Churn](https://github.com/LeonardLeo/Analysing-Key-Performance-Indicators-Leading-to-Customer-Churn-in-Banks) | Exploring customer behaviour and classification methods to identify churn risk. |
+## Other projects worth exploring
 
-[Browse my public repositories](https://github.com/LeonardLeo?tab=repositories)
+### [Context-Aware Conversational Agent (CACA)](https://github.com/LeonardLeo/Context-Aware-Conversational-Agent--CACA-)
 
-## What I like working on
+This project explores what it takes for a chatbot to carry on a conversation rather than simply answer one message at a time. If you tell it something about yourself and correct that information later, how should it decide what to remember? How can you tell whether a response came from stored information or was generated by a language model?
 
-| Area | Tools and approaches |
-| :--- | :--- |
-| Machine learning & AI | Python, scikit-learn, PyTorch, Transformers, model evaluation |
-| Data science & analytics | SQL, pandas, NumPy, SciPy, statistical analysis, visualisation |
-| Software & product development | FastAPI, JavaScript, TypeScript, React, APIs, PostgreSQL |
-| Engineering workflows | Git, Docker, pytest, GitHub Actions, reproducible experiments |
+The application lets you explore those questions directly through a browser. It combines conversation memory with local language models and tools for identifying the meaning and emotional tone of a message. There are also experiments comparing model performance, response times and the ability to remember information.
 
-I'm particularly interested in how mathematical ideas and machine learning can be translated into useful software. I care about understandable code, meaningful evaluation and building systems that can be maintained beyond the first working version.
+### [CareOS](https://github.com/LeonardLeo/CareOS)
 
-## Connect
+CareOS is an ongoing software project centred on the day-to-day running of home-based care services. It explores how technology can help bring together work that would otherwise be spread across different systems, such as staff scheduling and care documentation.
 
-I enjoy exchanging ideas with people working on data, AI, open-source software and practical technology.
+It is an opportunity to explore a different kind of problem from the ones in my machine learning repositories. Here, the challenge is also about how an application should behave when people depend on it to carry out their work. The project is still in development.
 
-[Email](mailto:workwithtechleo@gmail.com) · [Medium](https://medium.com/@workwithtechleo)
+### [UK House Price Modelling](https://github.com/LeonardLeo/Creating-a-Predictive-Model-and-Analyzing-the-Impact-of-Brexit-on-UK-House-Prices)
 
+This is an example of how my interest in Economics overlaps with data science. The project explores UK house prices around Brexit, using historical data to investigate changes in the housing market and build predictive models. It is an interesting setting for thinking about the difference between identifying a pattern in data and establishing why that pattern occurred.
+
+### [Bank Customer Churn](https://github.com/LeonardLeo/Analysing-Key-Performance-Indicators-Leading-to-Customer-Churn-in-Banks)
+
+What can a bank learn from the behaviour of customers who decide to leave? This project looks at that question through data analysis and classification, a type of machine learning used to predict which group an observation belongs to. The idea is to explore the factors associated with churn and whether they can help identify customers who may be at risk of leaving.
+
+You can find more of my work in my [public repositories](https://github.com/LeonardLeo?tab=repositories).
+
+## What I work with
+
+Python is the language I use most often. For data analysis, I regularly work with pandas, NumPy and SQL. For machine learning, much of my work uses scikit-learn, PyTorch and the Transformers ecosystem.
+
+As I have become more involved in building applications, I have also worked with FastAPI, JavaScript, TypeScript, React and PostgreSQL. I use Git to manage my code and tools such as pytest and GitHub Actions to test it. Docker is useful when a project needs a consistent environment to run in.
+
+The tools I choose depend on the problem. Sometimes a few lines of Python or a well-written SQL query are all that is needed. Other problems require a more involved application with its own data pipeline, backend and interface.
+
+## Away from the code
+
+I still enjoy teaching and sharing what I learn. Writing about data, explaining a mathematical concept or helping someone understand why their model is behaving a certain way can be just as rewarding as building the model itself.
+
+If you come across something here that interests you, feel free to explore the code, raise an issue or get in touch. I'm always happy to exchange ideas with people who enjoy learning and building things.
+
+[Read my articles on Medium](https://medium.com/@workwithtechleo) | [Email me](mailto:workwithtechleo@gmail.com)
