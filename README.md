@@ -46,7 +46,7 @@ CareOS is an ongoing software project centred on the day-to-day running of home-
 
 It is an opportunity to explore a different kind of problem from the ones in my machine learning repositories. Here, the challenge is also about how an application should behave when people depend on it to carry out their work. The project is still in development.
 
-### [UK House Price Modelling](https://github.com/LeonardLeo/Creating-a-Predictive-Model-and-Analyzing-the-Impact-of-Brexit-on-UK-House-Prices)
+### [UK House Price Modelling](https://github.com/LeonardLeo/UK-House-Prices-and-Brexit-Analysis)
 
 This is an example of how my interest in Economics overlaps with data science. The project explores UK house prices around Brexit, using historical data to investigate changes in the housing market and build predictive models. It is an interesting setting for thinking about the difference between identifying a pattern in data and establishing why that pattern occurred.
 
